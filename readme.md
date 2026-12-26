@@ -135,6 +135,28 @@ The dashboard displays the predicted class and model probability score.
 - Probability comparison bar chart
 - Patient health metrics
 - Patient summary table
+  ## 📊 Model Performance
+
+Five machine learning algorithms were evaluated.
+
+| Model | Accuracy | F1 Score |
+|---|---:|---:|
+| **KNN** | **88.59%** | **89.86%** |
+| Logistic Regression | 87.50% | 88.78% |
+| Naive Bayes | 86.96% | 87.88% |
+| SVM (RBF Kernel) | 86.41% | 88.04% |
+| Decision Tree | 77.17% | 78.79% |
+
+## 🏆 Best Model
+
+- **Algorithm:** K-Nearest Neighbors (KNN)
+- **Accuracy:** 88.59%
+- **F1 Score:** 89.86%
+
+KNN achieved the highest accuracy and F1 score
+among the evaluated models and was selected
+for the deployed application.
+
 
 ## ☁️ Deployment
 
