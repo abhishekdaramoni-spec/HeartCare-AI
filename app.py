@@ -498,7 +498,7 @@ st.caption(
 
 st.markdown("""
 <div class="footer">
-    ❤️ HeartCare AI | Developed by Akarsh
+    ❤️ HeartCare AI | Developed by ABHISHEK DARAMONI
     <br>
     Powered by KNN Machine Learning
 </div>
